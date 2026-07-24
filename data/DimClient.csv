@@ -1,0 +1,101 @@
+ClientID,ClientName,Industry,Region,ClientTier
+1,Hunt Group Ltd,Education,London,Enterprise
+2,"Lynch, Begum and Wilson Ltd",Financial Services,UK North,Growth
+3,Williams Ltd Ltd,Healthcare,UK South,Growth
+4,Rice-Miller Ltd,Healthcare,London,Growth
+5,Kemp-White Ltd,Education,Scotland,Enterprise
+6,Shah LLC Ltd,Financial Services,Scotland,Enterprise
+7,"Harvey, Cook and Murray Ltd",Manufacturing,London,Strategic
+8,"Yates, Lewis and Young Ltd",Financial Services,London,Growth
+9,"Hudson, Miles and Naylor Ltd",Healthcare,UK South,Growth
+10,Bradley-Todd Ltd,Public Sector,Scotland,Growth
+11,"Evans, Shaw and Hanson Ltd",Financial Services,Scotland,Strategic
+12,"Pearson, Harper and Johnson Ltd",Healthcare,Scotland,Growth
+13,"Curtis, Hudson and Parkes Ltd",Manufacturing,UK South,Growth
+14,Russell-Lord Ltd,Manufacturing,Scotland,Enterprise
+15,Smith-Foster Ltd,Retail,London,Enterprise
+16,Thompson-Reynolds Ltd,Healthcare,Midlands,Enterprise
+17,Miller-Davies Ltd,Retail,UK North,Enterprise
+18,"Goddard, Roberts and Davey Ltd",Healthcare,UK South,Growth
+19,Griffiths and Sons Ltd,Retail,London,Enterprise
+20,"Oliver, Clayton and Parry Ltd",Financial Services,Midlands,Enterprise
+21,Newman Group Ltd,Financial Services,UK North,Growth
+22,Shaw Inc Ltd,Retail,Scotland,Strategic
+23,"Lewis, Harris and Singh Ltd",Retail,London,Enterprise
+24,Clements PLC Ltd,Education,Midlands,Enterprise
+25,"McCarthy, Johnson and Smith Ltd",Public Sector,London,Enterprise
+26,James-Mills Ltd,Manufacturing,London,Growth
+27,Smith-Griffin Ltd,Public Sector,UK North,Enterprise
+28,Burrows and Sons Ltd,Education,Scotland,Growth
+29,"Hammond, Iqbal and Anderson Ltd",Retail,Scotland,Growth
+30,Fuller and Sons Ltd,Healthcare,London,Strategic
+31,Harrison-George Ltd,Financial Services,UK South,Growth
+32,Sutton PLC Ltd,Retail,London,Enterprise
+33,Jones and Sons Ltd,Healthcare,London,Strategic
+34,Mills Group Ltd,Manufacturing,UK North,Growth
+35,Sharp-Riley Ltd,Manufacturing,UK North,Growth
+36,Thomas-Rose Ltd,Healthcare,UK North,Growth
+37,Summers Inc Ltd,Retail,UK South,Enterprise
+38,Parker-Davies Ltd,Education,UK North,Strategic
+39,Francis-Williams Ltd,Education,London,Growth
+40,Stewart Inc Ltd,Public Sector,UK South,Enterprise
+41,"Knight, Parry and Mills Ltd",Public Sector,UK South,Strategic
+42,Hudson-Atkins Ltd,Healthcare,Midlands,Enterprise
+43,"Morris, Hughes and Thomas Ltd",Manufacturing,UK North,Strategic
+44,Smith-Jarvis Ltd,Education,Scotland,Growth
+45,"Bowen, Price and Lee Ltd",Healthcare,UK North,Enterprise
+46,"Scott, Hall and Freeman Ltd",Financial Services,UK South,Growth
+47,"Todd, Allan and Crawford Ltd",Financial Services,UK North,Enterprise
+48,Hunter-Parker Ltd,Manufacturing,UK North,Growth
+49,Ryan Group Ltd,Financial Services,UK South,Growth
+50,White and Sons Ltd,Public Sector,UK North,Enterprise
+51,Shepherd-Richardson Ltd,Healthcare,Midlands,Growth
+52,"Cooper, Jones and Reynolds Ltd",Manufacturing,Midlands,Growth
+53,Cook-Cooke Ltd,Healthcare,UK North,Growth
+54,Marshall-Powell Ltd,Healthcare,UK South,Growth
+55,"Carey, Chapman and Blake Ltd",Education,Scotland,Growth
+56,Clark-Donnelly Ltd,Public Sector,UK North,Growth
+57,Reynolds PLC Ltd,Education,Scotland,Strategic
+58,Murray Ltd Ltd,Manufacturing,Scotland,Enterprise
+59,Lewis-Rogers Ltd,Manufacturing,UK North,Strategic
+60,"Graham, Harrison and Naylor Ltd",Healthcare,UK South,Enterprise
+61,"Booth, Green and Collins Ltd",Public Sector,Midlands,Enterprise
+62,Chambers and Sons Ltd,Financial Services,London,Enterprise
+63,"Rogers, Bolton and Flynn Ltd",Financial Services,UK South,Growth
+64,Thompson-Lawrence Ltd,Education,UK South,Enterprise
+65,Kirk Ltd Ltd,Education,Midlands,Enterprise
+66,"Edwards, Jones and Dale Ltd",Public Sector,London,Growth
+67,"Russell, Andrews and Stevens Ltd",Manufacturing,Midlands,Strategic
+68,Lee-Turner Ltd,Public Sector,Midlands,Growth
+69,"Collins, Wood and Hamilton Ltd",Public Sector,UK North,Strategic
+70,"Bibi, Bryant and Gardner Ltd",Public Sector,London,Growth
+71,Walker Ltd Ltd,Education,London,Growth
+72,Pearson Inc Ltd,Education,Scotland,Enterprise
+73,Gregory Group Ltd,Retail,UK North,Strategic
+74,"Smith, Patterson and Frost Ltd",Financial Services,UK North,Growth
+75,Boyle-Hunt Ltd,Manufacturing,UK South,Growth
+76,Johnson Group Ltd,Manufacturing,London,Growth
+77,Henderson-Moss Ltd,Education,UK North,Growth
+78,Walton LLC Ltd,Public Sector,UK South,Strategic
+79,Alexander-Hill Ltd,Public Sector,London,Enterprise
+80,Jones-Jones Ltd,Education,UK North,Strategic
+81,"Cook, Rogers and Hall Ltd",Education,Scotland,Growth
+82,Fletcher-Richardson Ltd,Public Sector,UK South,Growth
+83,Scott-Poole Ltd,Healthcare,UK North,Enterprise
+84,"Barker, Bates and Johnson Ltd",Healthcare,Scotland,Strategic
+85,Hughes-Phillips Ltd,Public Sector,London,Enterprise
+86,"Day, Gilbert and Lucas Ltd",Public Sector,UK North,Enterprise
+87,Kennedy-Dickinson Ltd,Manufacturing,London,Growth
+88,"Clarke, Perry and Barker Ltd",Financial Services,UK North,Growth
+89,Johnson Ltd Ltd,Retail,UK South,Growth
+90,Lowe-Crawford Ltd,Financial Services,UK South,Enterprise
+91,"King, Ali and Wilson Ltd",Public Sector,London,Strategic
+92,"Wilson, King and Hussain Ltd",Financial Services,Midlands,Growth
+93,Banks-Begum Ltd,Financial Services,Scotland,Growth
+94,Murray-Turner Ltd,Healthcare,UK South,Growth
+95,Dickinson-Hodgson Ltd,Education,Midlands,Growth
+96,Thornton-Collier Ltd,Public Sector,UK South,Enterprise
+97,"Young, Howe and Mason Ltd",Retail,Scotland,Growth
+98,Harris-Turner Ltd,Public Sector,Midlands,Enterprise
+99,Ashton-Jones Ltd,Healthcare,Scotland,Strategic
+100,"Harris, Clark and Begum Ltd",Education,UK South,Strategic

@@ -1,0 +1,61 @@
+ConsultantID,ConsultantName,Role,Grade,Team,CapacityHoursPerMonth
+1,Sandra Walsh-Khan,Consultant,Mid,Dynamics 365 F&O,150
+2,Andrea Rees-Thorpe,Senior Consultant,Senior,Azure Data & AI,150
+3,Marcus Green-Hunt,Senior Consultant,Mid,Dynamics 365 F&O,150
+4,Jenna Coleman,Consultant,Junior,Azure Data & AI,140
+5,Hilary Stone,Project Manager,Senior,M365 Modern Work,150
+6,Richard Davies,BI Analyst,Senior,Azure Data & AI,140
+7,Elliot Ryan,BI Analyst,Mid,Power Platform,160
+8,Dr Jodie James,BI Analyst,Mid,Dynamics 365 CE,140
+9,Miss Suzanne Thomas,Consultant,Mid,Dynamics 365 CE,160
+10,Mrs Beverley Henry,BI Analyst,Junior,Power Platform,150
+11,Kerry Edwards,Senior Consultant,Junior,Dynamics 365 F&O,140
+12,Reece Jones,Consultant,Senior,Power Platform,150
+13,Abdul Jones,Senior Consultant,Mid,M365 Modern Work,150
+14,Marian Winter,Project Manager,Senior,M365 Modern Work,150
+15,Dr Victoria Myers,Senior Consultant,Mid,Dynamics 365 CE,150
+16,Dr Jason Nixon,Consultant,Mid,M365 Modern Work,150
+17,Alice Edwards,Consultant,Junior,Dynamics 365 CE,160
+18,Sylvia Read,Consultant,Junior,Power Platform,150
+19,Russell Reed-Palmer,Project Manager,Junior,Power Platform,150
+20,Leon Owen,BI Analyst,Junior,Power Platform,160
+21,Ms Katherine Jones,Senior Consultant,Mid,Dynamics 365 CE,150
+22,Steven Robertson,Senior Consultant,Junior,Power Platform,160
+23,Emma Thomas,Consultant,Junior,Power Platform,140
+24,Christine Warren,Senior Consultant,Mid,Dynamics 365 F&O,140
+25,Sylvia Richardson,Senior Consultant,Junior,Power Platform,150
+26,Mr Duncan Green,Consultant,Mid,M365 Modern Work,150
+27,Mrs Katie Lamb,Project Manager,Junior,Dynamics 365 CE,150
+28,Ms Emma Short,Consultant,Senior,Dynamics 365 F&O,160
+29,Josephine Hartley,Consultant,Mid,Azure Data & AI,160
+30,Roger Bibi,Senior Consultant,Mid,Dynamics 365 CE,150
+31,Judith Smith,Consultant,Senior,M365 Modern Work,160
+32,Geraldine Cooper,Data Analyst,Mid,Dynamics 365 CE,150
+33,Dominic Bell,Data Analyst,Senior,M365 Modern Work,160
+34,Elliot Collins,BI Analyst,Mid,M365 Modern Work,140
+35,Mrs Paula Scott,Consultant,Senior,Azure Data & AI,150
+36,Dean Dixon,Consultant,Junior,Dynamics 365 CE,150
+37,Andrea Taylor,Consultant,Junior,Azure Data & AI,150
+38,Bethany O'Neill,Data Analyst,Mid,Azure Data & AI,150
+39,Liam Wilson,Data Analyst,Junior,Dynamics 365 CE,150
+40,Jeremy Howell,Data Analyst,Mid,Power Platform,160
+41,Patrick Smith,Data Analyst,Mid,Power Platform,140
+42,Gerard Hughes,Senior Consultant,Junior,Azure Data & AI,150
+43,Clifford Taylor,Project Manager,Mid,Dynamics 365 F&O,160
+44,Maurice Smith,Data Analyst,Mid,Azure Data & AI,150
+45,Dr Bruce George,Senior Consultant,Mid,Azure Data & AI,140
+46,Anne Mitchell,Data Analyst,Junior,Azure Data & AI,140
+47,Sheila Shepherd,Data Analyst,Junior,Power Platform,160
+48,Mr Shane Yates,Project Manager,Senior,Power Platform,150
+49,Dr Gavin Griffiths,Consultant,Senior,Power Platform,150
+50,Danny Smith,Project Manager,Senior,Azure Data & AI,160
+51,Dr Peter Evans,Consultant,Mid,Dynamics 365 F&O,160
+52,Miss Andrea Parker,Consultant,Junior,Power Platform,150
+53,Daniel Payne-Garner,Project Manager,Mid,Dynamics 365 CE,150
+54,Pamela Murray-Webb,Consultant,Mid,Dynamics 365 CE,160
+55,Toby Charlton,Consultant,Mid,Dynamics 365 CE,160
+56,Jonathan Murphy,Data Analyst,Mid,M365 Modern Work,160
+57,Abdul Gray-Power,Senior Consultant,Junior,Azure Data & AI,160
+58,Ms Georgina Booth,BI Analyst,Senior,Dynamics 365 CE,160
+59,Miss Linda Gray,Senior Consultant,Mid,Azure Data & AI,160
+60,Alexander Johnston-Hill,Data Analyst,Mid,Dynamics 365 CE,160
